@@ -120,14 +120,95 @@ entities:
     dps:
       - id: 110
         optional: true
+        # on/off flag for this start
         name: sensor
         type: base64
+        mask: "01000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: "Disabled"
+          - value: "Enabled"
       - id: 110
         optional: true
-        # flags for days of the week Sun-Sat, plus a bit for on/off
-        name: days
+        # Day/enable flags confirmed against a real device: bit0 is the
+        # enabled flag, bits1-7 are Sat,Fri,Thu,Wed,Tue,Mon,Sun ascending.
+        name: sunday
         type: base64
-        mask: "FF000000"
+        mask: "80000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 110
+        optional: true
+        name: saturday
+        type: base64
+        mask: "02000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 110
+        optional: true
+        name: friday
+        type: base64
+        mask: "04000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 110
+        optional: true
+        name: thursday
+        type: base64
+        mask: "08000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 110
+        optional: true
+        name: wednesday
+        type: base64
+        mask: "10000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 110
+        optional: true
+        name: tuesday
+        type: base64
+        mask: "20000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 110
+        optional: true
+        name: monday
+        type: base64
+        mask: "40000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
       - id: 110
         optional: true
         name: minutes_duration
@@ -154,13 +235,95 @@ entities:
     dps:
       - id: 111
         optional: true
+        # on/off flag for this start
         name: sensor
-        type: string
+        type: base64
+        mask: "01000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: "Disabled"
+          - value: "Enabled"
       - id: 111
         optional: true
-        name: days
+        # Day/enable flags confirmed against a real device: bit0 is the
+        # enabled flag, bits1-7 are Sat,Fri,Thu,Wed,Tue,Mon,Sun ascending.
+        name: sunday
         type: base64
-        mask: "FF000000"
+        mask: "80000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 111
+        optional: true
+        name: saturday
+        type: base64
+        mask: "02000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 111
+        optional: true
+        name: friday
+        type: base64
+        mask: "04000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 111
+        optional: true
+        name: thursday
+        type: base64
+        mask: "08000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 111
+        optional: true
+        name: wednesday
+        type: base64
+        mask: "10000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 111
+        optional: true
+        name: tuesday
+        type: base64
+        mask: "20000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 111
+        optional: true
+        name: monday
+        type: base64
+        mask: "40000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
       - id: 111
         optional: true
         name: minutes_duration
@@ -187,13 +350,95 @@ entities:
     dps:
       - id: 112
         optional: true
+        # on/off flag for this start
         name: sensor
-        type: string
+        type: base64
+        mask: "01000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: "Disabled"
+          - value: "Enabled"
       - id: 112
         optional: true
-        name: days
+        # Day/enable flags confirmed against a real device: bit0 is the
+        # enabled flag, bits1-7 are Sat,Fri,Thu,Wed,Tue,Mon,Sun ascending.
+        name: sunday
         type: base64
-        mask: "FF000000"
+        mask: "80000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 112
+        optional: true
+        name: saturday
+        type: base64
+        mask: "02000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 112
+        optional: true
+        name: friday
+        type: base64
+        mask: "04000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 112
+        optional: true
+        name: thursday
+        type: base64
+        mask: "08000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 112
+        optional: true
+        name: wednesday
+        type: base64
+        mask: "10000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 112
+        optional: true
+        name: tuesday
+        type: base64
+        mask: "20000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 112
+        optional: true
+        name: monday
+        type: base64
+        mask: "40000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
       - id: 112
         optional: true
         name: minutes_duration
@@ -534,14 +779,95 @@ entities:
     dps:
       - id: 157
         optional: true
+        # on/off flag for this start
         name: sensor
         type: base64
+        mask: "01000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: "Disabled"
+          - value: "Enabled"
       - id: 157
-        # flags for days of the week Sun-Sat, plus a bit for on/off
         optional: true
-        name: days
+        # Day/enable flags confirmed against a real device: bit0 is the
+        # enabled flag, bits1-7 are Sat,Fri,Thu,Wed,Tue,Mon,Sun ascending.
+        name: sunday
         type: base64
-        mask: "FF000000"
+        mask: "80000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 157
+        optional: true
+        name: saturday
+        type: base64
+        mask: "02000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 157
+        optional: true
+        name: friday
+        type: base64
+        mask: "04000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 157
+        optional: true
+        name: thursday
+        type: base64
+        mask: "08000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 157
+        optional: true
+        name: wednesday
+        type: base64
+        mask: "10000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 157
+        optional: true
+        name: tuesday
+        type: base64
+        mask: "20000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 157
+        optional: true
+        name: monday
+        type: base64
+        mask: "40000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
       - id: 157
         optional: true
         name: minutes_duration
@@ -568,13 +894,95 @@ entities:
     dps:
       - id: 158
         optional: true
+        # on/off flag for this start
         name: sensor
-        type: string
+        type: base64
+        mask: "01000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: "Disabled"
+          - value: "Enabled"
       - id: 158
         optional: true
-        name: days
+        # Day/enable flags confirmed against a real device: bit0 is the
+        # enabled flag, bits1-7 are Sat,Fri,Thu,Wed,Tue,Mon,Sun ascending.
+        name: sunday
         type: base64
-        mask: "FF000000"
+        mask: "80000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 158
+        optional: true
+        name: saturday
+        type: base64
+        mask: "02000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 158
+        optional: true
+        name: friday
+        type: base64
+        mask: "04000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 158
+        optional: true
+        name: thursday
+        type: base64
+        mask: "08000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 158
+        optional: true
+        name: wednesday
+        type: base64
+        mask: "10000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 158
+        optional: true
+        name: tuesday
+        type: base64
+        mask: "20000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 158
+        optional: true
+        name: monday
+        type: base64
+        mask: "40000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
       - id: 158
         optional: true
         name: minutes_duration
@@ -601,13 +1009,95 @@ entities:
     dps:
       - id: 159
         optional: true
+        # on/off flag for this start
         name: sensor
-        type: string
+        type: base64
+        mask: "01000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: "Disabled"
+          - value: "Enabled"
       - id: 159
         optional: true
-        name: days
+        # Day/enable flags confirmed against a real device: bit0 is the
+        # enabled flag, bits1-7 are Sat,Fri,Thu,Wed,Tue,Mon,Sun ascending.
+        name: sunday
         type: base64
-        mask: "FF000000"
+        mask: "80000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 159
+        optional: true
+        name: saturday
+        type: base64
+        mask: "02000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 159
+        optional: true
+        name: friday
+        type: base64
+        mask: "04000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 159
+        optional: true
+        name: thursday
+        type: base64
+        mask: "08000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 159
+        optional: true
+        name: wednesday
+        type: base64
+        mask: "10000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 159
+        optional: true
+        name: tuesday
+        type: base64
+        mask: "20000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
+      - id: 159
+        optional: true
+        name: monday
+        type: base64
+        mask: "40000000"
+        mapping:
+          - dps_val: null
+            value: null
+          - dps_val: 0
+            value: false
+          - value: true
       - id: 159
         optional: true
         name: minutes_duration
